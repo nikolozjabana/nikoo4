@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0074D9; /* exact blue */
+  color: white;
+}
+
+.container {
+  width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.banner {
+  width: 600px;
+  border-radius: 20px;
+  display: block;
+  margin: 20px auto 40px auto;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 20px 0 20px 0;
+  color: black;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.card {
+  width: 130px;
+  text-align: center;
+}
+
+.card img {
+  width: 130px;
+  height: auto;
+  border-radius: 5px;
+  display: block;
+}
+
+.card p {
+  font-size: 16px;
+  color: white;
+  margin-top: 5px;
+}
+
+/* -------------------- PHONE VIEW -------------------- */
+@media (max-width: 600px) {
+  .container {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .banner {
+    width: 100%;
+    border-radius: 0; /* square edges like your screenshot */
+    margin: 0 0 20px 0;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 per row */
+    gap: 20px 10px;
+    justify-items: center;
+  }
+
+  .card {
+    width: 90%;
+    text-align: center;
+  }
+
+  .card img {
+    width: 100%;
+  }
+
+  .section-title {
+    font-size: 32px;
+    margin: 30px 0 15px 10px;
+  }
+}
